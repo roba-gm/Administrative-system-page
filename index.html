@@ -1,380 +1,629 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Comparative Public Administration: Turkey vs Ethiopia | Group 8</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background: #eef2f5;
-            font-family: 'Segoe UI', 'Roboto', 'Georgia', 'Times New Roman', serif;
-            line-height: 1.55;
-            color: #1e2a3a;
-            padding: 2rem 1rem;
-        }
-
-        .paper {
-            max-width: 1200px;
-            margin: 0 auto;
-            background: white;
-            border-radius: 20px;
-            box-shadow: 0 20px 40px -12px rgba(0,0,0,0.15);
-            overflow: hidden;
-            padding: 2rem 2rem 3rem;
-        }
-
-        /* header & title */
-        .university-header {
-            text-align: center;
-            border-bottom: 3px solid #b22234;
-            margin-bottom: 1.8rem;
-            padding-bottom: 1rem;
-        }
-        .uni-name {
-            font-size: 1.1rem;
-            letter-spacing: 1px;
-            font-weight: 600;
-            color: #2c5282;
-        }
-        .course {
-            font-size: 1rem;
-            color: #2d3748;
-            margin-top: 0.25rem;
-        }
-        h1 {
-            font-size: 2rem;
-            margin-top: 1rem;
-            color: #0f3b5f;
-            font-weight: 700;
-            text-align: center;
-        }
-        .subtitle {
-            text-align: center;
-            font-size: 1rem;
-            color: #2c5282;
-            border-bottom: 1px solid #cbd5e0;
-            padding-bottom: 0.75rem;
-            margin-bottom: 1.5rem;
-            font-style: italic;
-        }
-        .group-meta {
-            background: #f8fafc;
-            padding: 0.9rem 1.2rem;
-            border-radius: 20px;
-            margin-bottom: 2rem;
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            border: 1px solid #e2e8f0;
-            font-size: 0.9rem;
-        }
-        .group-meta span {
-            font-weight: 600;
-            color: #0f3b5f;
-        }
-
-        /* headings */
-        h2 {
-            font-size: 1.6rem;
-            margin-top: 1.8rem;
-            margin-bottom: 0.75rem;
-            color: #1e4a6e;
-            border-left: 5px solid #b22234;
-            padding-left: 1rem;
-        }
-        h3 {
-            font-size: 1.3rem;
-            margin: 1.2rem 0 0.6rem;
-            color: #2c3e50;
-            font-weight: 600;
-        }
-        h4 {
-            font-size: 1.1rem;
-            font-weight: 600;
-            margin: 1rem 0 0.4rem;
-            color: #2b6a9f;
-        }
-
-        /* tables */
-        .compare-table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 1.2rem 0;
-            font-size: 0.95rem;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-        }
-        .compare-table th {
-            background: #1f4e79;
-            color: white;
-            padding: 10px 12px;
-            text-align: left;
-            font-weight: 600;
-        }
-        .compare-table td {
-            border: 1px solid #d1d9e6;
-            padding: 10px 12px;
-            vertical-align: top;
-            background-color: #fff;
-        }
-        .compare-table tr:nth-child(even) td {
-            background-color: #f9fbfe;
-        }
-        .dimension-badge {
-            background: #e9ecef;
-            font-weight: 700;
-            width: 20%;
-        }
-
-        .insight-note {
-            background: #f0f7ff;
-            border-left: 5px solid #2c7da0;
-            padding: 1rem 1.2rem;
-            margin: 1.2rem 0;
-            border-radius: 12px;
-            font-style: normal;
-        }
-
-        .nutshell {
-            background: #fef9e3;
-            border: 1px solid #fadf8a;
-            border-radius: 24px;
-            padding: 1.5rem;
-            margin: 2rem 0 1.5rem;
-            font-weight: 500;
-        }
-
-
-.references {
-            background: #f8f9fa;
-            padding: 1.2rem 1.5rem;
-            border-radius: 18px;
-            font-size: 0.85rem;
-            margin-top: 2rem;
-            border-top: 2px solid #cbd5e0;
-        }
-        .references h3 {
-            margin-top: 0;
-        }
-
-        footer {
-            margin-top: 2rem;
-            text-align: center;
-            font-size: 0.8rem;
-            color: #5a6e7c;
-            border-top: 1px solid #e2e8f0;
-            padding-top: 1.5rem;
-        }
-
-        @media (max-width: 700px) {
-            .paper {
-                padding: 1.2rem;
-            }
-            .compare-table th, .compare-table td {
-                padding: 8px;
-                font-size: 0.85rem;
-            }
-            h2 {
-                font-size: 1.4rem;
-            }
-        }
-        .highlight {
-            font-weight: 600;
-            color: #b22234;
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="paper">
-    <div class="university-header">
-        <div class="uni-name">Ethiopia Public Service University</div>
-        <div class="uni-name">College of Management, Leadership and Governance – Est. 1995</div>
-        <div class="course">Comparative Public Administration and Global Trends (FDN 2035)</div>
-        <h1>Turkish Administrative System vs. Ethiopia</h1>
-        <div class="subtitle">A systematic comparison: structure, power, bureaucracy, law, fiscal policy & reform trajectories</div>
+    <!-- Top Reading Progress Bar -->
+    <div class="progress-track" aria-hidden="true">
+        <div class="progress-bar" id="progressBar"></div>
     </div>
 
-    <div class="group-meta">
-        <span>📌 Group 8 – Public Administration System of Turkey</span>
-        <span>📅 Submitted: Week 11, Sem. II, AY 2025/26</span>
-        <span>👥 Members: (Group 8 list – as per class roster)</span>
+    <div class="page-wrapper">
+        <!-- Sticky Utility & Control Toolbar -->
+        <nav class="toolbar" aria-label="Document controls">
+            <div class="toolbar-brand">
+                <span class="brand-tag">FDN 2035</span>
+                <span class="brand-title">Turkey vs. Ethiopia</span>
+            </div>
+            <div class="toolbar-actions">
+                <input
+                    type="search"
+                    id="searchInput"
+                    class="search-input"
+                    placeholder="Filter sections or terms..."
+                    aria-label="Search report content"
+                >
+                <button type="button" id="toggleAllBtn" class="btn btn-outline">Collapse All</button>
+                <button type="button" id="themeToggleBtn" class="btn btn-outline" aria-label="Toggle color theme">Dark Mode</button>
+                <button type="button" id="printBtn" class="btn btn-primary">Print / PDF</button>
+            </div>
+        </nav>
+
+        <main class="paper">
+            <!-- Header -->
+            <header class="university-header">
+                <p class="uni-name">Ethiopia Public Service University</p>
+                <p class="uni-sub">College of Management, Leadership and Governance &bull; Est. 1995</p>
+                <p class="course">Comparative Public Administration and Global Trends (FDN 2035)</p>
+                <h1>Turkish Administrative System vs. Ethiopia</h1>
+                <p class="subtitle">A systematic comparison of state structure, executive power, bureaucracy, law, fiscal policy, and digital reform trajectories</p>
+
+                <div class="group-meta">
+                    <div><strong>Group:</strong> Group 8 &ndash; Public Administration System of Turkey</div>
+                    <div><strong>Submitted:</strong> Week 11, Sem. II, AY 2025/26</div>
+                    <div><strong>Instructor:</strong> Dr. Desalegn Sherkabu Abadama</div>
+                    <div><strong>Members:</strong> Group 8 List (per class roster)</div>
+                </div>
+            </header>
+
+            <!-- KPI Snapshot Strip -->
+            <section class="kpi-grid" aria-label="Key indicators at a glance">
+                <div class="kpi-card">
+                    <span class="kpi-label">State Structure</span>
+                    <strong class="kpi-value">Unitary vs. Federal</strong>
+                    <span class="kpi-detail">Ankara central rule vs. 12 regions + chartered cities</span>
+                </div>
+                <div class="kpi-card">
+                    <span class="kpi-label">Tax-to-GDP Ratio</span>
+                    <strong class="kpi-value">~20% vs. ~13%</strong>
+                    <span class="kpi-detail">Turkey (2025) vs. Ethiopia (broadening tax base)</span>
+                </div>
+                <div class="kpi-card">
+                    <span class="kpi-label">Digital ID / e-Gov</span>
+                    <strong class="kpi-value">68.2M vs. 40.9M+</strong>
+                    <span class="kpi-detail">e-Devlet users vs. Fayda Digital ID enrollments</span>
+                </div>
+                <div class="kpi-card">
+                    <span class="kpi-label">Ombudsman Established</span>
+                    <strong class="kpi-value">2013 vs. 1999</strong>
+                    <span class="kpi-detail">Law No. 6328 (KDK) vs. EIO Mandate</span>
+                </div>
+            </section>
+
+            <!-- Interactive Filter Bar -->
+            <section class="controls-panel" aria-label="Comparison filters">
+                <div class="control-group">
+                    <span class="control-label">Country View:</span>
+                    <div class="segmented-control" role="group" aria-label="Country column filter">
+                        <button type="button" class="seg-btn active" data-country="both">Both</button>
+                        <button type="button" class="seg-btn" data-country="turkey">Turkey Only</button>
+                        <button type="button" class="seg-btn" data-country="ethiopia">Ethiopia Only</button>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <span class="control-label">Topic Filter:</span>
+                    <div class="chip-group" id="categoryChips">
+                        <button type="button" class="chip active" data-filter="all">All</button>
+                        <button type="button" class="chip" data-filter="governance">Governance &amp; Power</button>
+                        <button type="button" class="chip" data-filter="bureaucracy">Bureaucracy &amp; Law</button>
+                        <button type="button" class="chip" data-filter="fiscal">Fiscal &amp; Policy</button>
+                        <button type="button" class="chip" data-filter="reform">Culture &amp; Reform</button>
+                    </div>
+                </div>
+            </section>
+
+            <p id="resultStatus" class="result-status" aria-live="polite"></p>
+
+            <!-- Quick Table of Contents -->
+            <nav class="toc" aria-label="Section navigation">
+                <h3>Jump to Section</h3>
+                <div class="toc-links">
+                    <a href="#sec-1">1. Structure</a>
+                    <a href="#sec-2">2. Power</a>
+                    <a href="#sec-3">3. Executive</a>
+                    <a href="#sec-4">4. Bureaucracy</a>
+                    <a href="#sec-5">5. Law &amp; Ombudsman</a>
+                    <a href="#sec-6">6. Policy Capacity</a>
+                    <a href="#sec-7">7. Participation</a>
+                    <a href="#sec-8">8. Fiscal Policy</a>
+                    <a href="#sec-9">9. Culture &amp; History</a>
+                    <a href="#sec-10">10. Digital Reform</a>
+                    <a href="#sec-11">11. Policy Lessons</a>
+                    <a href="#sec-summary">Summary Matrix</a>
+                    <a href="#sec-references">References</a>
+                </div>
+            </nav>
+
+            <!-- 1. STRUCTURE -->
+            <section class="report-section" id="sec-1" data-category="governance">
+                <button type="button" class="section-header" aria-expanded="true">
+                    <h2>1. Structure of Government: Unitary vs. Federal</h2>
+                    <span class="chevron" aria-hidden="true"></span>
+                </button>
+                <div class="section-body">
+                    <table class="compare-table">
+                        <thead>
+                            <tr>
+                                <th class="col-dim">Dimension</th>
+                                <th class="col-tr">Turkey</th>
+                                <th class="col-et">Ethiopia</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="col-dim">System Type</td>
+                                <td class="col-tr"><strong>Unitary State</strong> &ndash; supreme central authority concentrated in Ankara.</td>
+                                <td class="col-et"><strong>Federal Democratic Republic</strong> &ndash; 12 Regional States plus chartered cities (Addis Ababa &amp; Dire Dawa).</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Local Governance</td>
+                                <td class="col-tr">Provincial special administrations (<em>İl Özel İdareleri</em>) and 1,400+ municipalities operating under central oversight.</td>
+                                <td class="col-et">Multi-tier subnational system: Region &rarr; Zone &rarr; Woreda (district) &rarr; Kebele councils grounded in ethnic federalism.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Power Flow</td>
+                                <td class="col-tr">Top-down and centralized; provincial governors serve as appointed extensions of the central executive.</td>
+                                <td class="col-et">Constitutional division of powers, though regions remain fiscally dependent on federal grant transfers.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="insight-note">
+                        <strong>Key Takeaway:</strong> Turkey’s unitary architecture concentrates policy design in Ankara for nationwide uniformity, whereas Ethiopia’s ethnic federalism grants regions <em>de jure</em> autonomy while fiscal dependence produces significant <em>de facto</em> centralization.
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. POWER DISTRIBUTION -->
+            <section class="report-section" id="sec-2" data-category="governance">
+                <button type="button" class="section-header" aria-expanded="true">
+                    <h2>2. Distribution of Power: Centralization vs. Decentralization</h2>
+                    <span class="chevron" aria-hidden="true"></span>
+                </button>
+                <div class="section-body">
+                    <table class="compare-table">
+                        <thead>
+                            <tr>
+                                <th class="col-dim">Parameter</th>
+                                <th class="col-tr">Turkey</th>
+                                <th class="col-et">Ethiopia</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="col-dim">Degree of Centralization</td>
+                                <td class="col-tr">Highly centralized; the 2017 presidential transition reinforced executive control across ministries and agencies.</td>
+                                <td class="col-et">Federal system with autonomous regional states, though strategic policymaking and macro-planning often remain centralized.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Regional / Local Autonomy</td>
+                                <td class="col-tr">Limited fiscal autonomy; local administrations execute delegated services under tightly controlled central budgets.</td>
+                                <td class="col-et">Regions possess separate legislative councils, courts, and budgets, yet rely heavily on federal block grants.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Fiscal Independence</td>
+                                <td class="col-tr">Local revenues subject to central oversight; notable recentralization trend since 2019.</td>
+                                <td class="col-et">Constitutional taxing powers exist, but persistent horizontal imbalances require equalization transfers from the center.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 3. EXECUTIVE SYSTEM -->
+            <section class="report-section" id="sec-3" data-category="governance">
+                <button type="button" class="section-header" aria-expanded="true">
+                    <h2>3. Executive System: Presidential vs. Parliamentary Republic</h2>
+                    <span class="chevron" aria-hidden="true"></span>
+                </button>
+                <div class="section-body">
+                    <table class="compare-table">
+                        <thead>
+                            <tr>
+                                <th class="col-dim">Feature</th>
+                                <th class="col-tr">Turkey</th>
+                                <th class="col-et">Ethiopia</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="col-dim">System Type</td>
+                                <td class="col-tr"><strong>Presidential system</strong> (enacted following the 2017 constitutional referendum).</td>
+                                <td class="col-et"><strong>Parliamentary republic</strong> under the 1995 Federal Constitution.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Head of State</td>
+                                <td class="col-tr">President (holds full executive authority; the office of Prime Minister was abolished).</td>
+                                <td class="col-et">President (largely ceremonial head of state).</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Head of Government</td>
+                                <td class="col-tr">President &ndash; appoints/dismisses ministers, issues presidential decrees, and steers executive agencies.</td>
+                                <td class="col-et">Prime Minister &ndash; exercises chief executive power and leads the Council of Ministers.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Executive&ndash;Legislature Link</td>
+                                <td class="col-tr">Formal separation of powers, characterized in practice by strong executive dominance over policy direction.</td>
+                                <td class="col-et">Fused executive&ndash;legislative mandate; the PM and cabinet are accountable to the House of Peoples' Representatives (HPR).</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 4. BUREAUCRATIC ORGANIZATION -->
+            <section class="report-section" id="sec-4" data-category="bureaucracy">
+                <button type="button" class="section-header" aria-expanded="true">
+                    <h2>4. Bureaucratic Organization: Merit, Professionalism &amp; Traditions</h2>
+                    <span class="chevron" aria-hidden="true"></span>
+                </button>
+                <div class="section-body">
+                    <table class="compare-table">
+                        <thead>
+                            <tr>
+                                <th class="col-dim">Dimension</th>
+                                <th class="col-tr">Turkey</th>
+                                <th class="col-et">Ethiopia</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="col-dim">Civil Service Basis</td>
+                                <td class="col-tr">Mixed patrimonial and traditional bureaucracy layered with managerial reforms; merit principles face politicization pressures.</td>
+                                <td class="col-et">Transitioning from patronage toward merit-based systems, bolstered by the Merit and Wage Board (2024).</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Legal Framework &amp; Staffing</td>
+                                <td class="col-tr">Civil Servants Law No. 657 defines status, duties, and tenure, though senior appointments are often politicized.</td>
+                                <td class="col-et">Ongoing civil service proclamations targeting merit-based recruitment, competency testing, and professional training.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Administrative Tradition</td>
+                                <td class="col-tr">Ottoman state-centric patrimonial legacy combined with New Public Management (NPM) contracting and efficiency tools.</td>
+                                <td class="col-et">Developmental state orientation paired with Weberian rule-based bureaucratic structures.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Key Recent Reform</td>
+                                <td class="col-tr">Post-2017 restructuring of senior bureaucracy and stronger integration of Ombudsman oversight (Law No. 6328).</td>
+                                <td class="col-et">Second round of civil service reform (2025) emphasizing technical competence, neutrality, and service standards.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 5. LEGAL & OMBUDSMAN -->
+            <section class="report-section" id="sec-5" data-category="bureaucracy">
+                <button type="button" class="section-header" aria-expanded="true">
+                    <h2>5. Legal Framework, Rule of Law &amp; Accountability</h2>
+                    <span class="chevron" aria-hidden="true"></span>
+                </button>
+                <div class="section-body">
+                    <table class="compare-table">
+                        <thead>
+                            <tr>
+                                <th class="col-dim">Aspect</th>
+                                <th class="col-tr">Turkey</th>
+                                <th class="col-et">Ethiopia</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="col-dim">Rule of Law</td>
+                                <td class="col-tr">1982 Constitutional framework; recurring debates over judicial independence following expanded executive appointment powers.</td>
+                                <td class="col-et">1995 Federal Constitution with strong rights guarantees; enforcement gaps persist across regions and courts remain under-resourced.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Ombudsman Institution</td>
+                                <td class="col-tr">Public Ombudsman Institution (KDK), established 2013 (Law No. 6328); 30.4% of 2025 complaints involved the public personnel regime.</td>
+                                <td class="col-et">Ethiopian Institution of the Ombudsman (EIO), established 1999; reports directly to the House of Peoples' Representatives.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Transparency Mechanisms</td>
+                                <td class="col-tr">Right to Information Law (2014) reinforced by the State Inspection Council (DDK).</td>
+                                <td class="col-et">Access to Information framework developing alongside EIO maladministration investigations and Federal Ethics bodies.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="insight-note">
+                        <strong>Comparative Insight:</strong> Both countries adopted Nordic-inspired Ombudsman institutions to strengthen administrative accountability and citizen redress. While KDK processes high volumes of personnel and service complaints, EIO focuses heavily on institutional maladministration and access to public information.
+                    </div>
+                </div>
+            </section>
+
+            <!-- 6. POLICY IMPLEMENTATION -->
+            <section class="report-section" id="sec-6" data-category="fiscal">
+                <button type="button" class="section-header" aria-expanded="true">
+                    <h2>6. Public Policy Implementation Capacity</h2>
+                    <span class="chevron" aria-hidden="true"></span>
+                </button>
+                <div class="section-body">
+                    <table class="compare-table">
+                        <thead>
+                            <tr>
+                                <th class="col-dim">Factor</th>
+                                <th class="col-tr">Turkey</th>
+                                <th class="col-et">Ethiopia</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="col-dim">Inter-agency Coordination</td>
+                                <td class="col-tr">Centralized, deconcentrated provincial offices maintain uniform execution nationwide.</td>
+                                <td class="col-et">Whole-of-Government Approach (WGA) across ministries, frequently slowed by weak inter-ministerial coordination.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Institutional Capacity</td>
+                                <td class="col-tr">Mature institutions backed by established internal audit, inspection, and performance tracking units.</td>
+                                <td class="col-et">Noticeable implementation gap: ambitious policies often outpace skilled staffing, funding, and regional infrastructure.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Delivery Efficiency</td>
+                                <td class="col-tr">High procedural consistency across provinces due to unitary command lines.</td>
+                                <td class="col-et">Developmental state mobilizes large campaigns and resources, though uneven regional outcomes persist.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 7. PARTICIPATION -->
+            <section class="report-section" id="sec-7" data-category="governance">
+                <button type="button" class="section-header" aria-expanded="true">
+                    <h2>7. Citizen Participation &amp; Oversight</h2>
+                    <span class="chevron" aria-hidden="true"></span>
+                </button>
+                <div class="section-body">
+                    <table class="compare-table">
+                        <thead>
+                            <tr>
+                                <th class="col-dim">Mechanism</th>
+                                <th class="col-tr">Turkey</th>
+                                <th class="col-et">Ethiopia</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="col-dim">Electoral System</td>
+                                <td class="col-tr">Regular multiparty parliamentary and presidential elections alongside concerns over democratic backsliding.</td>
+                                <td class="col-et">Regular federal and regional council elections; genuine multiparty competitiveness remains widely debated.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Grassroots Participation</td>
+                                <td class="col-tr"><em>Muhtarlık</em> (elected neighborhood headmen) and voluntary municipal citizen councils.</td>
+                                <td class="col-et">Kebele and Woreda assemblies complemented by traditional <em>Idir</em> mutual-aid associations embedded in community life.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">External Oversight</td>
+                                <td class="col-tr">Ombudsman (KDK), State Inspection Council (DDK), Court of Accounts, and parliamentary inquiries.</td>
+                                <td class="col-et">EIO, Office of the Federal Auditor General (OFAG), and parliamentary standing committees.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 8. FISCAL ADMINISTRATION -->
+            <section class="report-section" id="sec-8" data-category="fiscal">
+                <button type="button" class="section-header" aria-expanded="true">
+                    <h2>8. Fiscal Administration &amp; Budgeting</h2>
+                    <span class="chevron" aria-hidden="true"></span>
+                </button>
+                <div class="section-body">
+                    <table class="compare-table">
+                        <thead>
+                            <tr>
+                                <th class="col-dim">Component</th>
+                                <th class="col-tr">Turkey</th>
+                                <th class="col-et">Ethiopia</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="col-dim">Tax-to-GDP Ratio</td>
+                                <td class="col-tr">~20% (2025) &ndash; progressive personal income tax (15&ndash;40%) and 25% corporate tax rate.</td>
+                                <td class="col-et">~13% &ndash; actively broadening the tax base under the Income Tax Amendment Proclamation No. 1395/2025.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Budget Process</td>
+                                <td class="col-tr">Executive-driven central budget formulation with tight Ministry of Treasury and Finance controls.</td>
+                                <td class="col-et">Parliamentary approval with multi-year frameworks; capital execution relies partially on donor financing and FDI.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Intergovernmental Transfers</td>
+                                <td class="col-tr">Central revenue sharing to provinces and municipalities with limited local discretion over rates.</td>
+                                <td class="col-et">Substantial federal equalization block grants to regional states; horizontal fiscal gaps remain significant.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Digital Tax Tools</td>
+                                <td class="col-tr">KURGAN &amp; VEDAS automated risk/audit platforms paired with nationwide e-filing.</td>
+                                <td class="col-et">Ongoing digital tax modernization extending compliance coverage to emerging digital economic activities.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 9. CULTURAL & HISTORICAL -->
+            <section class="report-section" id="sec-9" data-category="reform">
+                <button type="button" class="section-header" aria-expanded="true">
+                    <h2>9. Cultural &amp; Historical Context</h2>
+                    <span class="chevron" aria-hidden="true"></span>
+                </button>
+                <div class="section-body">
+                    <table class="compare-table">
+                        <thead>
+                            <tr>
+                                <th class="col-dim">Legacy</th>
+                                <th class="col-tr">Turkey</th>
+                                <th class="col-et">Ethiopia</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="col-dim">Historical Roots</td>
+                                <td class="col-tr">Ottoman Empire: patrimonial sultanate with an extended centralized household bureaucracy.</td>
+                                <td class="col-et">Ancient statehood with unbroken independence (aside from 1935&ndash;41 occupation), imperial rule, and the Dergue regime.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Social Diversity</td>
+                                <td class="col-tr">Predominantly Turkish population with a significant Kurdish minority and ongoing debates over inclusion.</td>
+                                <td class="col-et">80+ ethnic groups accommodated through constitutional ethnic federalism and multilingual administration.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Administrative Culture</td>
+                                <td class="col-tr">Strong state-centric authority tradition gradually blended with NPM performance practices.</td>
+                                <td class="col-et">Communal <em>Idir</em> solidarity and developmental-state ethos transitioning toward accountable public service delivery.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Corruption &amp; Patrimonialism</td>
+                                <td class="col-tr">Neo-patrimonial networks persist alongside targeted anti-corruption and inspection reforms.</td>
+                                <td class="col-et">Deep patrimonial legacies present systemic hurdles in separating public resources from ruling-elite influence.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 10. REFORM AND DIGITAL GOVERNMENT -->
+            <section class="report-section" id="sec-10" data-category="reform">
+                <button type="button" class="section-header" aria-expanded="true">
+                    <h2>10. Reform &amp; Digital Government Trends</h2>
+                    <span class="chevron" aria-hidden="true"></span>
+                </button>
+                <div class="section-body">
+                    <table class="compare-table">
+                        <thead>
+                            <tr>
+                                <th class="col-dim">Reform Area</th>
+                                <th class="col-tr">Turkey</th>
+                                <th class="col-et">Ethiopia</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="col-dim">Digital Government</td>
+                                <td class="col-tr"><strong>e-Government Gateway (e-Devlet):</strong> 68.2M users and 8,665+ integrated services (2025); widespread paperless delivery.</td>
+                                <td class="col-et"><strong>Digital Ethiopia 2030 Strategy:</strong> Fayda Digital ID surpassed 40.9M+ enrollments; rapid expansion of online citizen services.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Decentralization Trajectory</td>
+                                <td class="col-tr">Recentralization trend since 2019 reversing earlier devolution reforms, reinforced by the executive presidency.</td>
+                                <td class="col-et">Woreda-level empowerment and the 2025 civil service reform aimed at strengthening local capacity and fiscal clarity.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Anti-Corruption Strategies</td>
+                                <td class="col-tr">Expanded inspection mandates for DDK and active Ombudsman complaint resolution.</td>
+                                <td class="col-et">Federal Ethics &amp; Anti-Corruption Commission, EIO oversight, and merit-based hiring to curb patronage.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Emerging Tech &amp; AI</td>
+                                <td class="col-tr">2026 AI Strategy integrating artificial intelligence into administrative decision-making and citizen portals.</td>
+                                <td class="col-et">Cloud/data center expansion and foundational AI governance frameworks under active development.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 11. POLICY LESSONS (ADDITIONAL SECTION) -->
+            <section class="report-section" id="sec-11" data-category="reform">
+                <button type="button" class="section-header" aria-expanded="true">
+                    <h2>11. Mutual Policy Lessons &amp; Strategic Takeaways</h2>
+                    <span class="chevron" aria-hidden="true"></span>
+                </button>
+                <div class="section-body">
+                    <div class="lessons-grid">
+                        <div class="lesson-card">
+                            <h3>What Ethiopia Can Adapt from Turkey</h3>
+                            <ul>
+                                <li><strong>Unified Service Portals:</strong> Consolidating fragmented federal and regional services under a single gateway modeled on <em>e-Devlet</em>.</li>
+                                <li><strong>Automated Tax Audits:</strong> Adopting risk-based digital audit workflows (similar to KURGAN/VEDAS) to raise the tax-to-GDP ratio beyond ~13%.</li>
+                                <li><strong>Ombudsman Caseload Tracking:</strong> Publishing granular annual complaint statistics (like KDK’s personnel breakdown) to drive targeted HR reform.</li>
+                            </ul>
+                        </div>
+                        <div class="lesson-card">
+                            <h3>What Turkey Can Observe from Ethiopia</h3>
+                            <ul>
+                                <li><strong>Pluralistic Inclusion:</strong> Institutional mechanisms designed to protect linguistic and regional representation in diverse societies.</li>
+                                <li><strong>Grassroots Social Capital:</strong> Leveraging community mutual-aid structures (<em>Idir</em>) to build citizen trust in local public programs.</li>
+                                <li><strong>Foundational Digital ID Speed:</strong> Scaling biometric identity rapidly via interoperable national platforms like Fayda to reach underserved populations.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- NUTSHELL -->
+            <section class="nutshell">
+                <h3>In a Nutshell</h3>
+                <p>While <strong class="accent-text">Turkey</strong> operates as a <strong>centralized unitary state</strong> with a powerful executive presidency rooted in Ottoman patrimonial traditions, <strong class="accent-text">Ethiopia</strong> functions as a <strong>decentralized ethnic federal system</strong> balancing 80+ ethnic groups with a developmental-state approach. Turkey maintains a more mature e-government ecosystem (68.2M users) and stronger tax mobilization (~20% of GDP), whereas Ethiopia is rapidly advancing digital identity (40.9M+ Fayda enrollments) and merit-based civil service reform. Both states face distinct governance tests&mdash;Turkey’s recentralization and judicial-independence concerns versus Ethiopia’s implementation gaps and fiscal dependency&mdash;yet both are investing heavily in digital transformation, Ombudsman accountability, and administrative modernization.</p>
+            </section>
+
+            <!-- SUMMARY MATRIX -->
+            <section class="report-section" id="sec-summary" data-category="all">
+                <button type="button" class="section-header" aria-expanded="true">
+                    <h2>Comparative Summary at a Glance</h2>
+                    <span class="chevron" aria-hidden="true"></span>
+                </button>
+                <div class="section-body">
+                    <table class="compare-table summary-table">
+                        <thead>
+                            <tr>
+                                <th class="col-dim">Dimension</th>
+                                <th class="col-tr">Turkey</th>
+                                <th class="col-et">Ethiopia</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="col-dim">Government Structure</td>
+                                <td class="col-tr">Unitary</td>
+                                <td class="col-et">Federal (ethnic-based)</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Executive Model</td>
+                                <td class="col-tr">Presidential (post-2017)</td>
+                                <td class="col-et">Parliamentary Republic</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Civil Service Basis</td>
+                                <td class="col-tr">Mixed patrimonial/merit; politicization risk</td>
+                                <td class="col-et">Reforming toward merit &amp; wage board</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Ombudsman</td>
+                                <td class="col-tr">Yes (KDK, 2013) &ndash; active</td>
+                                <td class="col-et">Yes (EIO, 1999) &ndash; accountable to HPR</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Key Driver</td>
+                                <td class="col-tr">Centralized efficiency &amp; digital government</td>
+                                <td class="col-et">Developmental state &amp; ethnic autonomy</td>
+                            </tr>
+                            <tr>
+                                <td class="col-dim">Core Challenge</td>
+                                <td class="col-tr">Judicial independence &amp; recentralization</td>
+                                <td class="col-et">Implementation gaps &amp; fiscal dependence</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- REFERENCES -->
+            <section class="references" id="sec-references">
+                <h3>References</h3>
+                <ol>
+                    <li>OECD (2025). <em>The role of subnational governments in adult skills systems: Türkiye Country Note</em>. Paris: OECD Publishing.</li>
+                    <li>Zarplı, Ç. &amp; Demez, E.G. (2025). <em>An Evaluation of the Presidential Systems of Two Turkic States</em>. Journal of Finance Letters, 40(123), 210&ndash;229.</li>
+                    <li>Özel, I. (2020). <em>Efficiency, Merit and Privilege: Public Administration Reforms in Brazil and Turkey</em>. SOAS Library, University of London.</li>
+                    <li>Turkish Ombudsman Institution (2025). <em>2025 Annual Report</em>. Ankara: KDK Yayınları.</li>
+                    <li>Daily Sabah (2025). <em>Türkiye expands e-Government Gateway with 9,000 services</em>.</li>
+                    <li>Nigussie Daba Heyi (2025). <em>Ethiopia's regions are de jure autonomous but de facto power remains centralised</em>. Centre on Constitutional Change, University of Edinburgh.</li>
+                    <li>The Reporter Ethiopia (2024). <em>Civil Service To See 'Merit And Wage Board' Chaired By Prime Minister</em>. Addis Ababa.</li>
+                    <li>Ethiopian Institution of the Ombudsman (EIO) &ndash; Official Mandate. Federal Negarit Gazeta (1999).</li>
+                    <li>IMF (2025). <em>Ethiopia’s interregional fiscal arrangements and subnational finance</em>. Washington, D.C.</li>
+                    <li>Addis Standard (2025). <em>Neo-Patrimonial Trap: Systemic analysis of institutional and cultural failure in Ethiopia's fight against corruption</em>.</li>
+                    <li>Republic of Turkey Presidential Digital Transformation Office (2025). <em>e-Devlet Performance Metrics</em>.</li>
+                    <li>Ethiopian Ministry of Innovation and Technology (2025). <em>Digital Ethiopia 2030: Implementation Report</em>.</li>
+                </ol>
+                <p class="ref-note"><strong>Note:</strong> Compiled data reflects updates as of May 2026 based on publicly available official reports and peer-reviewed studies.</p>
+            </section>
+
+            <footer class="doc-footer">
+                <p>&copy; Group 8 &ndash; Ethiopia Public Service University | Comparative Public Administration (FDN 2035) | Partial fulfillment of group assignment (15%).</p>
+                <p>Week 11, Sem. II, 2025/26 | Presented to Dr. Desalegn Sherkabu Abadama (Asst. Prof. of Public Management)</p>
+            </footer>
+        </main>
     </div>
 
-    <!-- 1. STRUCTURE -->
-    <h2>1. Structure of Government: Unitary vs. Federal</h2>
-    <table class="compare-table">
-        <thead><tr><th>Dimension</th><th>🇹🇷 Turkey</th><th>🇪🇹 Ethiopia</th></tr>
-        </thead>
-        <tbody>
-            <tr><td class="dimension-badge">System Type</td><td><strong>Unitary State</strong> – central authority in Ankara</td><td><strong>Federal Democratic Republic</strong> – 12 Regional States + chartered cities</td></tr>
-            <tr><td>Local Governance</td><td>Provincial special administrations (İl Özel İdareleri), 1,400+ municipalities</td><td>Woreda (districts) & Kebele councils; strong ethnic federalism</td></tr>
-            <tr><td>Power Flow</td><td>Centralized; provinces act as extensions of the center</td><td>Constitution divides powers, but regions depend fiscally on federal transfers</td></tr>
-        </tbody>
-    </table>
-    <div class="insight-note">🔍 <strong>Key difference:</strong> Turkey’s hyper‑unitary model concentrates policy design in Ankara, while Ethiopia’s ethnic federalism grants regions de jure autonomy – though de facto centralization remains significant due to fiscal dependence.</div>
+    <button type="button" id="backToTop" class="back-to-top" aria-label="Back to top">&uarr;</button>
 
-    <!-- 2. POWER DISTRIBUTION -->
-    <h2>2. Distribution of Power: Centralization vs. Decentralization</h2>
-    <table class="compare-table">
-        <thead><tr><th>Parameter</th><th>Turkey</th><th>Ethiopia</th></tr></thead>
-        <tbody>
-            <tr><td>Degree of Centralization</td><td>Highly centralized; 2017 presidential system reinforced executive power</td><td>Federal system with autonomous regional states, but policymaking often centralized</td></tr>
-            <tr><td>Regional/Local Autonomy</td><td>Limited fiscal autonomy; provincial budgets tightly controlled</td><td>Regions have own budgets & legislative councils, yet heavy reliance on federal subsidies</td></tr>
-            <tr><td>Fiscal Independence</td><td>Local revenues subject to central oversight; recentralization trend since 2019</td><td>Constitutional fiscal powers, but horizontal imbalances; equalization transfers from centre</td></tr>
-        </tbody>
-    </table>
-
-
-<!-- 3. EXECUTIVE SYSTEM -->
-    <h2>3. Executive System: Presidential vs. Parliamentary Republic</h2>
-    <table class="compare-table">
-        <thead><tr><th>Feature</th><th>Turkey</th><th>Ethiopia</th></tr></thead>
-        <tbody>
-            <tr><td>System Type</td><td><strong>Presidential system</strong> (since 2017 constitutional referendum)</td><td><strong>Parliamentary republic</strong></td></tr>
-            <tr><td>Head of State</td><td>President (executive authority vested entirely, no prime minister)</td><td>President (ceremonial)</td></tr>
-            <tr><td>Head of Government</td><td>President – appoints/dismisses ministers, controls executive</td><td>Prime Minister – real executive power, chosen by parliament</td></tr>
-            <tr><td>Executive–Legislature</td><td>Strict separation; strong executive dominance</td><td>PM and cabinet accountable to House of Peoples' Representatives</td></tr>
-        </tbody>
-    </table>
-
-    <!-- 4. BUREAUCRATIC ORGANIZATION -->
-    <h2>4. Bureaucratic Organization: Merit, Professionalism & Traditions</h2>
-    <table class="compare-table">
-        <thead><tr><th>Dimension</th><th>Turkey</th><th>Ethiopia</th></tr></thead>
-        <tbody>
-            <tr><td>Civil Service Basis</td><td>Mixed patrimonial / traditional with managerial reforms; merit principle under strain</td><td>Transition from patronage to merit-based; new Merit and Wage Board (2024)</td></tr>
-            <tr><td>Professionalization</td><td>Law No. 657 governs civil servants; recruitment often politicised in practice</td><td>Ongoing reforms: merit-based recruitment, professional training expansion</td></tr>
-            <tr><td>Administrative Tradition</td><td>Ottoman patrimonial legacy + NPM influences (efficiency, contracting)</td><td>Developmental state + Weberian rule-based bureaucracy</td></tr>
-            <tr><td>Key Reform</td><td>Presidential system reshuffled top bureaucracy; Ombudsman (Law No. 6328)</td><td>Second round of civil service reform (2025), emphasis on skills & neutrality</td></tr>
-        </tbody>
-    </table>
-
-    <!-- 5. LEGAL & OMBUDSMAN -->
-    <h2>5. Legal Framework, Rule of Law & Accountability</h2>
-    <table class="compare-table">
-        <thead><tr><th>Aspect</th><th>Turkey</th><th>Ethiopia</th></tr></thead>
-        <tbody>
-            <tr><td>Rule of Law</td><td>Constitutional framework (1982 Const.); concerns over judicial independence after executive appointments</td><td>Strong Constitution (1995); implementation gaps across regions, judiciary more independent but under-resourced</td></tr>
-            <tr><td>Ombudsman Institution</td><td>Established 2013 (Law No. 6328); 30.4% of 2025 complaints related to public personnel regime</td><td>Ethiopian Institution of the Ombudsman (EIO) since 1999; accountable to House of Peoples’ Reps</td></tr>
-            <tr><td>Transparency mechanisms</td><td>Right to Information Law (2014) + State Inspection Council (DDK)</td><td>Access to Information Law (developing); Ombudsman investigates maladministration</td></tr>
-        </tbody>
-    </table>
-    <div class="insight-note">⚖️ Both countries have adopted the Nordic-inspired Ombudsman model to fight corruption and enhance citizens’ oversight, though effectiveness varies with political will and resources.</div>
-
-    <!-- 6. POLICY IMPLEMENTATION -->
-    <h2>6. Public Policy Implementation Capacity</h2>
-    <table class="compare-table">
-        <thead><tr><th>Factor</th><th>Turkey</th><th>Ethiopia</th></tr></thead>
-        <tbody>
-            <tr><td>Coordination</td><td>Centralized, deconcentrated offices (provincial governors) ensure uniformity</td><td>Whole-of-Government Approach (WGA) across ministries; often hindered by weak inter-ministerial dialogue</td></tr>
-            <tr><td>Institutional Capacity</td><td>Relatively robust institutions with established audit and oversight</td><td>Implementation gaps – great policy ideas, but limited experts, funding, and regional disparities</td></tr>
-
-
-<tr><td>Efficiency</td><td>Higher consistency due to unitary structure; local delivery mechanisms efficient</td><td>Developmental state model mobilizes resources, but outcome lag persists</td></tr>
-        </tbody>
-    </table>
-
-    <!-- 7. PARTICIPATION -->
-    <h2>7. Citizen Participation & Oversight</h2>
-    <table class="compare-table">
-        <thead><tr><th>Mechanism</th><th>Turkey</th><th>Ethiopia</th></tr></thead>
-        <tbody>
-            <tr><td>Electoral System</td><td>Multiparty parliamentary + presidential elections; regular but concerns over democratic backsliding</td><td>Regular elections; federal and regional councils, though multiparty system questioned in practice</td></tr>
-            <tr><td>Grassroots Participation</td><td>Muhtarlık (neighbourhood headmen), voluntary citizen councils</td><td>Kebele & Woreda assemblies; traditional Idir (communal mutual aid) integrated into local governance</td></tr>
-            <tr><td>Oversight</td><td>Ombudsman, State Inspection Council, parliamentary inquiries</td><td>Ombudsman, Auditor General, parliamentary oversight committees</td></tr>
-        </tbody>
-    </table>
-
-    <!-- 8. FISCAL ADMINISTRATION -->
-    <h2>8. Fiscal Administration & Budgeting</h2>
-    <table class="compare-table">
-        <thead><tr><th>Component</th><th>Turkey</th><th>Ethiopia</th></tr></thead>
-        <tbody>
-            <tr><td>Tax-to-GDP ratio</td><td>≈20% (2025) – progressive income tax (15–40%), corporate tax 25%</td><td>≈13% – broadening tax base; new Income Tax Amendment Proclamation No. 1395/2025</td></tr>
-            <tr><td>Budget process</td><td>Presidential system; central executive proposes budget, strong treasury control</td><td>Parliamentary approval; multi-year planning, but execution dependent on donor aid and direct investment</td></tr>
-            <tr><td>Intergovernmental transfers</td><td>Central transfers to provinces, limited local fiscal discretion</td><td>Significant equalization transfers to regions; horizontal gap remains challenge</td></tr>
-            <tr><td>Digital tax tools</td><td>KURGAN & VEDAS audit systems; modern e-filing</td><td>Digital tax modernization, taxing digital economic activities under new laws</td></tr>
-        </tbody>
-    </table>
-
-    <!-- 9. CULTURAL & HISTORICAL -->
-    <h2>9. Cultural & Historical Context</h2>
-    <table class="compare-table">
-        <thead><tr><th>Legacy</th><th>Turkey</th><th>Ethiopia</th></tr></thead>
-        <tbody>
-            <tr><td>Historical roots</td><td>Ottoman Empire: patrimonial, Islamic sultanate, extended household bureaucracy</td><td>Ancient civilization; unbroken independence (except 1935–41); imperial rule of Haile Selassie & Dergue military regime</td></tr>
-            <tr><td>Social diversity</td><td>Predominantly Turkish + Kurdish minority, recent focus on democratic reforms</td><td>80+ ethnic groups, constitutional ethnic federalism, multilingual administration</td></tr>
-            <tr><td>Administrative culture</td><td>State-centric, strong central authority legacy, gradual NPM influence</td><td>Communal “Idir” spirit, developmental state, evolving from patrimonialism to accountable service delivery</td></tr>
-            <tr><td>Corruption & patrimonialism</td><td>Neo-patrimonial practices persist, recent anti-corruption steps</td><td>Deep patrimonial legacy; state resources historically viewed as ruling elite property (systemic challenge)</td></tr>
-        </tbody>
-    </table>
-
-    <!-- 10. REFORM AND DIGITAL GOVERNMENT -->
-    <h2>10. Reform & Innovation Trends</h2>
-    <table class="compare-table">
-        <thead><tr><th>Reform area</th><th>Turkey</th><th>Ethiopia</th></tr></thead>
-        <tbody>
-            <tr><td>Digital Government</td><td><strong>e-Government Gateway:</strong> 68.2 million users, 8,665 services (2025). Paperless citizen services widespread.</td><td><strong>Digital Ethiopia 2030 Strategy;</strong> Fayda Digital ID: 40.9M+ enrolled, e-service expansion to reduce red tape.</td></tr>
-
-
-<tr><td>Decentralization reforms</td><td>Recentralization trend since 2019 (reverse of earlier devolution), presidential system further consolidates power</td><td>Woreda-level empowerment, second round civil service reform (2025), deepening local fiscal authority</td></tr>
-            <tr><td>Anti-corruption strategies</td><td>Ombudsman strengthened; State Inspection Council (DDK) granted new powers</td><td>Federal Ethics & Anti-Corruption Commission, Ombudsman, merit-based recruitment to fight patrimonialism</td></tr>
-            <tr><td>Emerging tech & AI</td><td>2026 AI Strategy – integrating AI into administrative workflows</td><td>Data center expansion & AI governance frameworks under development</td></tr>
-        </tbody>
-    </table>
-
-    <!-- NUTSHELL -->
-    <div class="nutshell">
-        <h3>📌 In a Nutshell</h3>
-        <p>While <span class="highlight">Turkey</span> operates as a <strong>centralized unitary state</strong> with a powerful executive presidency rooted in Ottoman patrimonial traditions, <span class="highlight">Ethiopia</span> functions as a <strong>decentralized ethnic federal system</strong> balancing 80+ ethnic groups with a developmental state approach. Turkey enjoys a more mature e‑government infrastructure (68M+ users) and established fiscal systems, whereas Ethiopia is rapidly reforming—launching Digital ID (40M+) and shifting toward merit‑based professional civil service. Both face distinct governance challenges: Turkey’s recentralization and democratic backsliding, Ethiopia’s implementation gaps and fiscal dependency. Yet both nations are actively investing in digital transformation, Ombudsman oversight, and public sector modernization to improve service delivery and citizens’ trust.</p>
-    </div>
-
-    <!-- COMPARATIVE SUMMARY TABLE (optional overview) -->
-    <h2>Comparative Summary at a Glance</h2>
-    <table class="compare-table">
-        <thead><tr><th>Dimension</th><th>Turkey</th><th>Ethiopia</th></tr></thead>
-        <tbody>
-            <tr><td>Government structure</td><td>Unitary</td><td>Federal (ethnic based)</td></tr>
-            <tr><td>Executive model</td><td>Presidential (post-2017)</td><td>Parliamentary Republic</td></tr>
-            <tr><td>Civil service basis</td><td>Mixed patrimonial/merit, politicisation risk</td><td>Reforming to merit & wage board</td></tr>
-            <tr><td>Ombudsman</td><td>Yes (2013) – active</td><td>Yes (EIO, 1999)</td></tr>
-            <tr><td>Key driver</td><td>Centralized efficiency & digital gov</td><td>Developmental state + ethnic autonomy</td></tr>
-            <tr><td>Core challenge</td><td>Judicial independence & recentralization</td><td>Implementation gaps & fiscal dependence</td></tr>
-        </tbody>
-    </table>
-
-    <!-- REFERENCES (Academic style) -->
-    <div class="references">
-        <h3>📚 References</h3>
-        <ul style="margin-left: 1.2rem; line-height: 1.5;">
-            <li>OECD (2025). <em>The role of subnational governments in adult skills systems: Türkiye Country note</em>. Paris: OECD Publishing.</li>
-            <li>Zarplı, Ç. & Demez, E.G. (2025). <em>An Evaluation of the Presidential Systems of Two Turkic States</em>. Journal of Finance Letters, 40(123), 210–229.</li>
-            <li>Özel, I. (2020). <em>Efficiency, Merit and Privilege: Public Administration Reforms in Brazil and Turkey</em>. SOAS Library, University of London.</li>
-            <li>Turkish Ombudsman Institution (2025). <em>2025 Annual Report</em>. Ankara: KDK Yayınları.</li>
-            <li>Daily Sabah (2025). <em>Türkiye expands e-Government Gateway with 9,000 services</em>. [Online]</li>
-            <li>Nigussie Daba Heyi (2025). <em>Ethiopia's regions are de jure autonomous but de facto power remains centralised</em>. Centre on Constitutional Change, University of Edinburgh.</li>
-
-
-<li>The Reporter Ethiopia (2024). <em>Civil Service To See 'Merit And Wage Board' Chaired By Prime Minister</em>. Addis Ababa.</li>
-            <li>Ethiopian Institution of the Ombudsman (EIO) – Official Mandate. Federal Negarit Gazeta (1999).</li>
-            <li>IMF (2025). <em>Ethiopia’s interregional fiscal arrangements and subnational finance</em>. Washington D.C.</li>
-            <li>Addis Standard (2025). <em>Neo-Patrimonial Trap: Systemic analysis of institutional, cultural failure in Ethiopia's fight against corruption</em>.</li>
-            <li>Republic of Turkey Presidential Digital Transformation Office (2025). <em>e-Devlet Performance Metrics</em>.</li>
-            <li>Ethiopian Ministry of Innovation and Technology (2025). <em>Digital Ethiopia 2030: Implementation Report</em>.</li>
-        </ul>
-        <p style="margin-top: 12px;"><strong>Note:</strong> All data reflects updates as of May 2026, based on publicly available official reports and peer-reviewed studies.</p>
-    </div>
-
-    <footer>
-        <p>© Group 8 – Ethiopia Public Service University | Comparative Public Administration (FDN 2035) | Submitted in partial fulfillment of group assignment (15%).</p>
-        <p>Date of submission: Week 11, Sem. II, 2025/26 | Presented to Dr. Desalegn Sherkabu Abadama (Asst. Prof. of Public Management)</p>
-    </footer>
-</div>
+    <script src="script.js"></script>
 </body>
 </html>
